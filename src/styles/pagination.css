@@ -1,0 +1,41 @@
+/* Styles for mobile pagination */
+.p-paginator-mobile {
+    justify-content: center;
+    background-color: transparent;
+    border: none;
+}
+
+.p-paginator-mobile .p-paginator-page,
+.p-paginator-mobile .p-paginator-next,
+.p-paginator-mobile .p-paginator-prev {
+    min-width: 2.5rem;
+    height: 2.5rem;
+}
+
+.p-paginator-mobile .p-paginator-pages {
+    display: flex;
+    gap: 0.25rem;
+}
+
+/* Desktop pagination styles */
+.p-datatable-responsive .p-paginator {
+    border: none;
+    background-color: transparent;
+    padding: 1rem 0;
+}
+
+/* Active page styles */
+.p-paginator .p-paginator-page.p-highlight {
+    background-color: #3B82F6;
+    color: white;
+}
+
+/* Hover styles */
+.p-paginator .p-paginator-page:not(.p-highlight):hover,
+.p-paginator .p-paginator-next:hover,
+.p-paginator .p-paginator-prev:hover,
+.p-paginator .p-paginator-first:hover,
+.p-paginator .p-paginator-last:hover {
+    background-color: #EFF6FF;
+    color: #3B82F6;
+}

@@ -1,0 +1,487 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Styles */
+@import "./styles/pagination.css";
+
+/* PrimeReact Theme */
+@import "primereact/resources/themes/lara-light-blue/theme.css";
+@import "primereact/resources/primereact.min.css";
+@import "primeicons/primeicons.css";
+
+/* RTL Support for Arabic */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .p-inputtext,
+[dir="rtl"] .p-dropdown,
+[dir="rtl"] .p-password,
+[dir="rtl"] input {
+  text-align: right;
+}
+
+[dir="rtl"] .p-password i.p-icon {
+  left: 0.75rem;
+  right: auto;
+}
+
+[dir="rtl"] .p-dropdown .p-dropdown-trigger {
+  right: auto;
+  left: 0;
+}
+
+[dir="rtl"] .p-dropdown .p-dropdown-label {
+  padding-right: 0.75rem;
+  padding-left: 2.5rem;
+}
+
+/* RTL Spacing Adjustments */
+[dir="rtl"] .space-x-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+[dir="rtl"] .pl-3 {
+  padding-left: 0;
+  padding-right: 0.75rem;
+}
+
+[dir="rtl"] .pr-3 {
+  padding-right: 0;
+  padding-left: 0.75rem;
+}
+
+/* RTL Panel Adjustments */
+.p-panel-rtl {
+  direction: rtl;
+}
+
+.p-panel-rtl .p-password-panel {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Pagination Styles */
+.p-paginator-mobile {
+  display: flex;
+  justify-content: center;
+  background-color: transparent;
+  border: none;
+  padding: 1rem 0;
+}
+
+.p-paginator-mobile .p-paginator-element {
+  min-width: 2.5rem;
+  height: 2.5rem;
+  margin: 0 0.2rem;
+}
+
+.p-paginator-mobile .p-paginator-page.p-highlight {
+  background-color: #3B82F6;
+  color: white;
+}
+
+.expense-dataview .p-paginator {
+  background-color: transparent;
+  border: none;
+  padding: 1rem 0;
+}
+
+.expense-dataview .p-paginator .p-paginator-element:not(.p-highlight):hover {
+  background-color: #EFF6FF;
+  color: #3B82F6;
+}
+
+.expense-dataview .p-paginator .p-paginator-page.p-highlight {
+  background-color: #3B82F6;
+  color: white;
+}
+
+/* Custom styles */
+.expense-card {
+  @apply bg-white rounded-lg shadow-md p-4 mb-4 border border-gray-200;
+}
+
+.stat-card {
+  @apply bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-lg p-6 shadow-lg;
+}
+
+.fab {
+  @apply fixed bottom-6 right-6 bg-blue-500 hover:bg-blue-600 text-white rounded-full p-4 shadow-lg transition-all duration-300 z-50;
+}
+
+.loading-spinner {
+  @apply animate-spin rounded-full h-8 w-8 border-b-2 border-blue-500;
+}
+
+/* Login Screen Specific Styles */
+.login-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Mobile Status Bar Simulation */
+.status-bar {
+  @apply bg-white px-6 pt-3 pb-2;
+}
+
+/* Custom Input Styles for Login */
+.login-input {
+  @apply w-full p-4 text-base border-0 bg-gray-50 rounded-lg;
+}
+
+.login-input:focus {
+  @apply ring-2 ring-blue-500 ring-opacity-50 bg-white;
+}
+
+/* Social Login Button Styles */
+.social-login-btn {
+  @apply w-full bg-white hover:bg-gray-50 border border-gray-200 text-gray-700 py-4 text-base font-medium rounded-lg flex items-center justify-center space-x-3 transition-all duration-200;
+}
+
+.social-login-btn:hover {
+  @apply shadow-md transform translate-y-[-1px];
+}
+
+/* Password Input Customization */
+.p-password {
+  @apply w-full !important;
+  display: block !important;
+}
+
+.p-password .p-inputtext {
+  @apply w-full !important;
+}
+
+.p-password .p-inputwrapper {
+  @apply w-full;
+}
+
+.password-input-mobile .p-password,
+.password-input-desktop .p-password {
+  @apply w-full block;
+}
+
+.password-input-mobile .p-password .p-inputtext,
+.password-input-desktop .p-password .p-inputtext {
+  @apply w-full;
+}
+
+.password-input-mobile .p-password .p-input-icon-right {
+  @apply right-3;
+}
+
+.password-input-desktop .p-password .p-input-icon-right {
+  @apply right-3;
+}
+
+.password-input-mobile .p-password .p-inputtext {
+  @apply p-4 text-base border-0 bg-gray-50 rounded-lg w-full;
+}
+
+.password-input-mobile .p-password .p-inputtext:focus {
+  @apply ring-2 ring-blue-500 ring-opacity-50 bg-white;
+}
+
+.password-input-desktop .p-password .p-inputtext {
+  @apply p-4 text-base border border-gray-300 rounded-lg w-full;
+}
+
+.password-input-desktop .p-password .p-inputtext:focus {
+  @apply ring-2 ring-blue-500 focus:border-blue-500;
+}
+
+/* Desktop Login Enhancements */
+@media (min-width: 1024px) {
+  .login-form-container {
+    @apply shadow-2xl rounded-2xl overflow-hidden;
+  }
+
+  .login-branding-side {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+
+  .login-form-side {
+    @apply bg-white;
+  }
+}
+
+/* Responsive Design Improvements */
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .p-dropdown {
+    @apply text-sm;
+  }
+
+  .p-inputnumber input {
+    @apply text-lg;
+  }
+
+  .p-calendar input {
+    @apply text-base;
+  }
+
+  .p-button {
+    @apply text-sm;
+  }
+
+  .p-button.p-button-lg {
+    @apply text-base py-3;
+  }
+
+  .p-dropdown-panel {
+    @apply max-h-60;
+  }
+
+  .p-calendar-panel {
+    @apply text-sm;
+  }
+
+  .p-fileupload-choose {
+    @apply w-full;
+  }
+
+  /* Mobile Login Specific */
+  .mobile-login-container {
+    @apply min-h-screen bg-white;
+  }
+
+  .mobile-brand {
+    @apply text-3xl font-bold text-blue-600 mb-8;
+  }
+}
+
+/* Tablet optimizations */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .p-card {
+    @apply shadow-md;
+  }
+
+  .p-button {
+    @apply px-6 py-3;
+  }
+
+  .p-inputtext,
+  .p-inputnumber input,
+  .p-calendar input {
+    @apply text-base py-3;
+  }
+
+  .p-dropdown {
+    @apply text-base;
+  }
+
+  /* Tablet Login Specific */
+  .tablet-login-form {
+    @apply max-w-lg mx-auto;
+  }
+}
+
+/* Desktop optimizations */
+@media (min-width: 1024px) {
+  .p-card {
+    @apply shadow-lg;
+  }
+
+  .p-button {
+    @apply px-8 py-3;
+  }
+
+  .p-inputtext,
+  .p-inputnumber input,
+  .p-calendar input {
+    @apply text-lg py-4;
+  }
+
+  .p-dropdown {
+    @apply text-base;
+  }
+
+  .expense-dataview .p-paginator {
+    @apply bg-white border-t border-gray-200 px-6 py-4;
+  }
+
+  /* Desktop Login Specific */
+  .desktop-login-container {
+    @apply min-h-screen flex;
+  }
+
+  .desktop-branding-panel {
+    @apply w-1/2 bg-gradient-to-br from-blue-600 to-blue-800 flex flex-col justify-center items-center text-white p-12;
+  }
+
+  .desktop-form-panel {
+    @apply w-1/2 flex items-center justify-center p-8 bg-white;
+  }
+}
+
+/* Custom mobile header gradient */
+.mobile-header-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Category selection styles */
+.category-grid-item {
+  @apply flex flex-col items-center p-3 rounded-xl border-2 transition-all duration-200;
+}
+
+.category-grid-item:hover {
+  @apply border-gray-300 shadow-sm;
+}
+
+.category-grid-item.selected {
+  @apply border-blue-500 bg-blue-50;
+}
+
+/* Bottom navigation styles */
+.bottom-nav {
+  @apply fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-4 py-2 z-50;
+}
+
+/* Expense list mobile styles */
+.expense-item-mobile {
+  @apply bg-white rounded-xl p-4 mb-3 shadow-sm border border-gray-100;
+}
+
+/* Enhanced hover effects for larger screens */
+@media (min-width: 1024px) {
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+
+  .category-button:hover {
+    transform: scale(1.05);
+  }
+
+  .stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* Improved focus states */
+.p-inputtext:focus,
+.p-inputnumber input:focus,
+.p-calendar input:focus,
+.p-dropdown:focus {
+  @apply ring-2 ring-blue-500 ring-opacity-50 border-blue-500;
+}
+
+/* Custom scrollbar for larger screens */
+@media (min-width: 1024px) {
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400;
+  }
+}
+
+/* Animation improvements */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Grid improvements for different screen sizes */
+.responsive-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .responsive-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .responsive-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .responsive-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+/* Login Screen Animation */
+.login-slide-in {
+  animation: slideInFromRight 0.5s ease-out;
+}
+
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Social Button Hover Effects */
+.social-btn-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Form Validation Styles */
+.form-error {
+  @apply text-red-500 text-sm mt-1 block;
+}
+
+.input-error {
+  @apply border-red-500 ring-red-500;
+}
+
+/* Loading States */
+.loading-overlay {
+  @apply absolute inset-0 bg-white bg-opacity-75 flex items-center justify-center;
+}
+
+.loading-spinner-login {
+  @apply animate-spin rounded-full h-6 w-6 border-b-2 border-blue-600;
+}

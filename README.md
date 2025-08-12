@@ -16,7 +16,7 @@ A comprehensive expense tracking application built with React, Vite, and modern 
 
 ## 🛠 Tech Stack
 
-- **Frontend Framework**: React 18 (JavaScript only - NO TypeScript)
+- **Frontend Framework**: React 18
 - **Build Tool**: Vite
 - **Styling**: Tailwind CSS
 - **UI Components**: PrimeReact
@@ -118,27 +118,6 @@ The application includes comprehensive tests covering:
 ### Supported Currencies
 - USD, EUR, GBP, SAR, AED, EGP, JPY
 
-## ✅ Project Guarantees
-
-### ✅ **100% JavaScript** 
-- No TypeScript files anywhere in the project
-- All files use `.js` and `.jsx` extensions only
-
-### ✅ **Minimal Dependencies**
-- Only 18 total dependencies (10 production + 8 dev)
-- No unnecessary packages
-- No shadcn/ui or other heavy UI libraries
-- Only essential packages for functionality
-
-### ✅ **Self-Contained Components**
-- All components work with included dependencies only
-- No external component libraries beyond PrimeReact
-- No missing dependencies
-
-### ✅ **Clean Project Structure**
-- No TypeScript config files
-- No unnecessary build configurations
-- Simple and clean file structure
 
 ## 🔧 File Structure
 
@@ -151,6 +130,7 @@ expense-tracker-app/
 │   ├── services/           # API services (.js)
 │   ├── utils/              # Utility functions (.js)
 │   ├── i18n/               # Internationalization (.js)
+|   |── pages/              # Project Pages (.jsx)
 │   ├── test/               # Test files (.js)
 │   ├── main.jsx            # Entry point
 │   ├── App.jsx             # Main app component
@@ -166,7 +146,7 @@ expense-tracker-app/
 ## 🎯 What You Get
 
 When you download this project, you get:
-- ✅ **Pure JavaScript React app** (no TypeScript anywhere)
+- ✅ **Pure JavaScript React app** 
 - ✅ **Minimal package.json** with only essential dependencies
 - ✅ **Working expense tracker** with all requested features
 - ✅ **Multi-language support** (English/Arabic with RTL)
@@ -176,10 +156,25 @@ When you download this project, you get:
 - ✅ **Unit tests** for core functionality
 - ✅ **Complete documentation**
 
-## 📄 License
 
-This project is licensed under the MIT License.
+UI screenshots
 
----
+##Login Page
+    ** Mobile Layout
+        ![login Page](image.png)
+    ** Desktop Layout
+    ![Login Page Desktop](image-7.png)
+    
+##Dashboard Page 
+    ** Mobile Layout
+        ![Dashboard Page Mobile Layout](image-1.png)
+        ![Dashboard Page Mobile Layout pagination](image-2.png)
+    ** Desktop Layout
+        ![Dashboard Page Desktop Layout ](image-5.png)
 
-**Note**: This project contains ONLY JavaScript files and essential dependencies. No TypeScript, no unnecessary packages, just a clean, working React expense tracker app.
+##Add Expense 
+    ** Mobile Layout
+        ![AddExpense](image-3.png)
+        ![AddExpense categories](image-4.png)
+    ** Desktop Layout
+    ![Add Expense Desktop ](image-6.png)
